@@ -1,0 +1,86 @@
+{
+    "7217928424": {
+        "phishing_links_created": 8,
+        "credentials_captured": 7,
+        "last_active": "2025-08-11 13:34:43",
+        "videos_captured": 20
+    },
+    "1009579136": {
+        "phishing_links_created": 2,
+        "credentials_captured": 2,
+        "videos_captured": 0,
+        "last_active": "2025-06-21 15:08:07"
+    },
+    "7561015354": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-10-02 18:50:29"
+    },
+    "5114498458": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-22 03:42:28"
+    },
+    "7925077462": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-22 12:45:15"
+    },
+    "5454291426": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-22 04:15:54"
+    },
+    "750164545": {
+        "phishing_links_created": 1,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-22 04:26:44"
+    },
+    "6808103406": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 5,
+        "last_active": "2025-06-22 16:21:59"
+    },
+    "6216530457": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-22 13:23:57"
+    },
+    "7463769195": {
+        "phishing_links_created": 4,
+        "credentials_captured": 2,
+        "videos_captured": 15,
+        "last_active": "2025-06-28 05:06:29"
+    },
+    "7872533404": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-22 16:21:59"
+    },
+    "1360538635": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-23 09:19:29"
+    },
+    "6051702087": {
+        "phishing_links_created": 0,
+        "credentials_captured": 0,
+        "videos_captured": 0,
+        "last_active": "2025-06-25 12:04:19"
+    },
+    "8137210003": {
+        "phishing_links_created": 6,
+        "credentials_captured": 3,
+        "videos_captured": 10,
+        "last_active": "2025-10-02 18:42:12"
+    }
+}
